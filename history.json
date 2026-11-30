@@ -1,11 +1,6 @@
 {
   "data": [
     {
-      "date": "2026-11-15",
-      "total_files": 5179,
-      "total_folders": 4
-    },
-    {
       "date": "2026-11-16",
       "total_files": 2414,
       "total_folders": 2
@@ -72,6 +67,11 @@
     },
     {
       "date": "2026-11-29",
+      "total_files": 0,
+      "total_folders": 1
+    },
+    {
+      "date": "2026-11-30",
       "total_files": 0,
       "total_folders": 1
     }
